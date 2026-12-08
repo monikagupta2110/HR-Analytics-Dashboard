@@ -50,7 +50,9 @@ The dashboard includes the following analysis:
 
 ## Dashboard Preview
 
-*Dashboard screenshot will be added here.*
+## Dashboard Preview
+
+![HR Analytics Dashboard](Screenshot%202026-12-08%20151947.png)
 
 ## Key Findings
 
